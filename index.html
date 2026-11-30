@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Website dạy học Lập trình Java</title><link rel="stylesheet" href="style.css"></head>
+<body><header></header>
+<main>
+ <section class="hero">
+  <h1>Website hỗ trợ dạy học Lập trình Java</h1>
+  <p>Học lý thuyết theo từng chương, luyện bài tập từ dễ đến khó kèm lời giải, sau đó làm bài kiểm tra hoặc thi và nhận điểm ngay trên hệ thống.</p>
+  <p><a class="btn acc" style="text-decoration:none;display:inline-block" href="chuong.html?c=1">Bắt đầu học</a></p>
+ </section>
+ <h2>Các chương học phần</h2>
+ <div class="grid" id="chs"></div>
+ <h2>Thực hành, kiểm tra và thi</h2>
+ <div class="grid"><a class="card hl" href="thuchanh.html"><h3>Phần thực hành</h3>Giáo viên tạo bài tập, bộ test và đề thi. Sinh viên nộp lời giải và được chấm điểm trực tiếp.</a></div>
+ <h2>Giới thiệu</h2>
+ <div class="sec"><h3>Mục tiêu</h3><p>Giúp sinh viên nắm vững nền tảng Java: cú pháp, cấu trúc điều khiển, mảng, chuỗi và lập trình hướng đối tượng.</p>
+ <h3>Cách học</h3><p>Mỗi chương gồm phần lý thuyết và 4 bài tập theo mức Dễ, Trung bình, Khá, Khó, kèm lời giải để đối chiếu. Phần thực hành có phân quyền Giáo viên và Sinh viên.</p></div>
+</main>
+<footer>241A010098 - Bài tập 27</footer>
+<script src="data.js"></script>
+<script>renderNav('Trang chủ');
+document.getElementById('chs').innerHTML=CHAPTERS.map((c,i)=>'<a class="card" href="chuong.html?c='+(i+1)+'"><h3>Chương '+(i+1)+'</h3><b>'+c.t+'</b><br>'+c.d+'</a>').join('');</script>
+</body></html>

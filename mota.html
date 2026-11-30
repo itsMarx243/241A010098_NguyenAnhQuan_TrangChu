@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mô tả trò chơi - Game kiểm tra tốc độ</title>
+<link rel="stylesheet" href="trangchu.css">
+</head>
+<body>
+<nav>
+  <ul>
+    <li><a href="index.html">Trang chủ</a></li>
+    <li><a href="241A010093-baitap23.html">Bài tập 23</a></li>
+    <li><a href="241A010098-baitap23a.html">Bài tập 23a</a></li>
+    <li><a href="241A010098-baitap26-phan1.html">Bài tập 23b</a></li>
+    <li><a href="huongdan.html">Hướng dẫn</a></li>
+    <li><a href="mota.html" class="active">Mô tả trò chơi</a></li>
+  </ul>
+</nav>
+<main>
+  <h1>Mô tả trò chơi</h1>
+  <p>Game kiểm tra tốc độ phản xạ: người chơi click vào mục tiêu xuất hiện ngẫu nhiên trong khu vực chơi 600 x 400 px trước khi nó đổi vị trí. Game viết bằng HTML, CSS và JavaScript thuần.</p>
+
+  <h2>Luật chơi</h2>
+  <ul>
+    <li>Mục tiêu xuất hiện ở tọa độ top và left ngẫu nhiên.</li>
+    <li>Click trúng: điểm tăng 1 và mục tiêu đổi vị trí ngay.</li>
+    <li>Không click kịp: mục tiêu tự đổi vị trí theo tốc độ của Level hiện tại.</li>
+    <li>Hết giờ: khóa mọi thao tác và hiển thị tổng điểm.</li>
+  </ul>
+
+  <h2>3 Level</h2>
+  <table>
+    <tr><th>Level</th><th>Tốc độ</th><th>Điều kiện lên Level</th></tr>
+    <tr><td>1</td><td>Chậm (1,5 giây)</td><td>Hơn 2/3 điểm max (7/10)</td></tr>
+    <tr><td>2</td><td>Trung bình (1 giây)</td><td>Hơn 2/3 điểm max (11/15)</td></tr>
+    <tr><td>3</td><td>Nhanh (0,6 giây)</td><td>Level cao nhất</td></tr>
+  </table>
+
+  <h2>Bảng xếp hạng</h2>
+  <p>Năm lượt chơi điểm cao nhất được lưu trong trình duyệt (localStorage) gồm tên, điểm, level, thời gian và ngày chơi.</p>
+</main>
+<footer>241A010098 - Game kiểm tra tốc độ</footer>
+</body>
+</html>

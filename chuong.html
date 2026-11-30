@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chương học - Java</title><link rel="stylesheet" href="style.css"></head>
+<body><header></header><main id="m"></main><footer>241A010098 - Bài tập 27</footer>
+<script src="data.js"></script>
+<script>
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+let n=parseInt(new URLSearchParams(location.search).get('c'))||1;
+if(n<1||n>CHAPTERS.length)n=1;
+const c=CHAPTERS[n-1];
+renderNav('Chương '+n);document.title='Chương '+n+' - '+c.t;
+let h='<h1>Chương '+n+': '+c.t+'</h1><h2>Phần lý thuyết</h2>';
+c.lec.forEach(s=>{h+='<div class="sec"><h3>'+s.h+'</h3><p>'+s.p+'</p>'+(s.code?'<pre>'+esc(s.code)+'</pre>':'')+'</div>'});
+h+='<h2>Bài tập (từ dễ đến khó)</h2>';
+c.ex.forEach((e,i)=>{h+='<div class="ex"><span class="lv lv'+e.l+'">'+LEVELS[e.l]+'</span><b>Bài '+(i+1)+'.</b> '+e.q+'<details><summary>Xem lời giải</summary><pre>'+esc(e.a)+'</pre></details></div>'});
+h+='<h2>Phần bài tập thực hành</h2><div class="sec"><p>Làm bài kiểm tra hoặc thi và chấm điểm trực tiếp.</p><a class="btn" style="text-decoration:none;display:inline-block" href="thuchanh.html">Vào phần thực hành</a></div>';
+h+='<p>'+(n>1?'<a href="chuong.html?c='+(n-1)+'">&larr; Chương '+(n-1)+'</a>':'')+' &nbsp; '+(n<CHAPTERS.length?'<a href="chuong.html?c='+(n+1)+'">Chương '+(n+1)+' &rarr;</a>':'')+'</p>';
+document.getElementById('m').innerHTML=h;
+</script></body></html>

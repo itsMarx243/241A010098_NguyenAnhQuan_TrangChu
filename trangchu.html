@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trang chủ - Nguyễn Anh Quân (241A010098)</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: #1d2433;
+      color: #f2efe6;
+      font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+
+    /* Thanh menu điều hướng */
+    nav {
+      background: #2a3347;
+      border-bottom: 3px solid #ffd166;
+      padding: 0 20px;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0 auto;
+      padding: 0;
+      max-width: 960px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    nav a {
+      display: block;
+      padding: 14px 18px;
+      color: #f2efe6;
+      text-decoration: none;
+      font-weight: 700;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    nav a:hover {
+      background: #3d4a66;
+    }
+
+    nav a.active {
+      background: #ffd166;
+      color: #1d2433;
+    }
+
+    /* Nội dung chính */
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 960px;
+      margin: 28px auto;
+      padding: 0 20px;
+    }
+
+    h1, h2, h3 {
+      color: #ffd166;
+    }
+
+    a {
+      color: #ffd166;
+    }
+
+    /* Thẻ thông tin sinh viên */
+    .profile-card {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 24px;
+      background: #2a3347;
+      border: 2px solid #3d4a66;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 32px;
+    }
+
+    .avatar-wrap img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #ffd166;
+      display: block;
+    }
+
+    .profile-info .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      background: #3d4a66;
+      color: #ffd166;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .profile-info h1 {
+      margin: 0 0 6px;
+      font-size: 30px;
+      color: #f2efe6;
+    }
+
+    .profile-info .mssv {
+      margin: 0 0 8px;
+      font-size: 18px;
+    }
+
+    .profile-info .mssv strong {
+      color: #ffd166;
+    }
+
+    .profile-info .desc {
+      margin: 0;
+      color: #c9c4b3;
+    }
+
+    /* Lưới thẻ bài tập */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      display: block;
+      background: #2a3347;
+      border: 2px solid #3d4a66;
+      border-radius: 12px;
+      padding: 20px;
+      text-decoration: none;
+      color: #f2efe6;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: #ffd166;
+    }
+
+    .card .tag {
+      display: inline-block;
+      padding: 3px 10px;
+      background: #ffd166;
+      color: #1d2433;
+      font-size: 13px;
+      font-weight: 700;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 15px;
+      color: #c9c4b3;
+    }
+
+    footer {
+      text-align: center;
+      padding: 16px;
+      background: #2a3347;
+      color: #c9c4b3;
+      border-top: 1px solid #3d4a66;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="trangchu.html" class="active">Trang chủ</a></li>
+      <li><a href="baitap25.html">Bài tập 25</a></li>
+      <li><a href="241A010098-baitap26-phan1.html">Bài tập 26</a></li>
+      <li><a href="index.html">Bài tập 27</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="profile-card">
+      <div class="avatar-wrap">
+        <!-- Thay 'avatar.jpg' bằng đường dẫn ảnh thật của bạn -->
+        <img src="c:\Users\AnhQuan\Pictures\871765131_1858999621943394_4401789796348370782_n.jpg" alt="Ảnh đại diện Nguyễn Anh Quân" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22150%22 height=%22150%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%233d4a66%22/><text x=%2250%25%22 y=%2252%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23ffd166%22 font-family=%22sans-serif%22 font-size=%2218%22 font-weight=%22bold%22>241A010098</text></svg>'">
+      </div>
+      <div class="profile-info">
+        <span class="badge">Hồ sơ sinh viên</span>
+        <h1>Nguyễn Anh Quân</h1>
+        <p class="mssv">Mã số sinh viên: <strong>241A010098</strong></p>
+        <p class="desc">Trang tổng hợp kết quả thực hành môn Lập trình Web (HTML, CSS, JavaScript).</p>
+      </div>
+    </section>
+
+    <section class="projects">
+      <h2>Danh sách bài tập thực hành</h2>
+      <div class="card-grid">
+        <a href="baitap25.html" class="card">
+          <span class="tag">Bài tập 25</span>
+          <h3>Trắc nghiệm Chương 3 &amp; 4</h3>
+          <p>Kết quả bài kiểm tra trắc nghiệm kiến thức CSS (Chương 3) và JavaScript (Chương 4).</p>
+        </a>
+
+        <a href="241A010098-baitap26-phan1.html" class="card">
+          <span class="tag">Bài tập 26</span>
+          <h3>Game kiểm tra tốc độ</h3>
+          <p>Trò chơi phản xạ nâng cao với 3 cấp độ (Level), tùy chỉnh thời gian và bảng xếp hạng Top 5.</p>
+        </a>
+
+        <a href="index.html" class="card">
+          <span class="tag">Bài tập 27</span>
+          <h3>Ứng dụng &amp; Thực hành JS</h3>
+          <p>Hệ thống bài tập thực hành JavaScript tổng hợp theo từng chương.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    241A010098 - Nguyễn Anh Quân
+  </footer>
+</body>
+</html>

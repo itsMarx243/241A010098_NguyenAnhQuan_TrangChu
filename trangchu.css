@@ -1,0 +1,92 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #1d2433;
+  color: #f2efe6;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+nav {
+  background: #2a3347;
+  border-bottom: 3px solid #ffd166;
+}
+nav ul {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0 12px;
+  max-width: 960px;
+  display: flex;
+  flex-wrap: wrap;
+}
+nav a {
+  display: block;
+  padding: 14px 16px;
+  color: #f2efe6;
+  text-decoration: none;
+  font-weight: 700;
+}
+nav a:hover { background: #3d4a66; }
+nav a.active { background: #ffd166; color: #1d2433; }
+nav a:focus-visible { outline: 3px solid #fff; outline-offset: -3px; }
+
+main { max-width: 960px; margin: 0 auto; padding: 32px 20px 48px; }
+h1 { margin: 0 0 8px; font-size: 32px; }
+h2 { margin: 28px 0 8px; font-size: 22px; color: #ffd166; }
+p, li { max-width: 70ch; }
+a { color: #ffd166; }
+
+/* Hồ sơ */
+.profile {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 28px;
+  padding: 28px;
+  background: #2a3347;
+  border-radius: 14px;
+}
+.avatar {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #ffd166;
+  background: #3d4a66;
+}
+.profile dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; font-size: 18px; }
+.profile dt { color: #c9c4b3; }
+.profile dd { margin: 0; font-weight: 700; }
+
+/* Thẻ bài tập */
+.cards {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+}
+.cards a {
+  display: block;
+  height: 100%;
+  padding: 16px;
+  background: #2a3347;
+  border-radius: 10px;
+  border-left: 5px solid #ffd166;
+  color: #f2efe6;
+  text-decoration: none;
+}
+.cards a:hover { background: #3d4a66; }
+.cards strong { display: block; font-size: 18px; }
+.cards span { color: #c9c4b3; font-size: 15px; }
+
+table { border-collapse: collapse; margin-top: 8px; }
+th, td { padding: 8px 14px; border-bottom: 1px solid #3d4a66; text-align: left; }
+th { color: #ffd166; }
+footer { text-align: center; color: #c9c4b3; padding: 16px; font-size: 14px; }
+
+@media (max-width: 520px) {
+  .profile { justify-content: center; text-align: center; }
+  .profile dl { text-align: left; }
+}
